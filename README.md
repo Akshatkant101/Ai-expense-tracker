@@ -1,4 +1,4 @@
-# 🧮 Finan Smart – AI Financial Advisor
+# 🧮 Finance Smart – AI Financial Advisor
 
 Finan Smart is an **AI-powered financial advice platform** built with the **latest Next.js**.  
 It helps users manage their **income, expenses, and budgets** while receiving **personalized AI-driven financial recommendations**.  
